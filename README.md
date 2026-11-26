@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Shahzaib Ali! 👋</h1>
-  <h3>Senior Data Engineer & Data Scientist | Berlin, Germany</h3>
+  <h3>Senior Data Guy| Berlin, Germany</h3>
   <p>Building scalable data pipelines, streaming solutions, and intelligent ML systems that turn complex data into business impact.</p>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=1000&color=00A1D6&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+actionable+insights;Building+scalable+pipelines+&+ML+solutions;Python+%7C+Spark+%7C+Cloud+%7C+AI" alt="Typing SVG" />
